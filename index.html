@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piedra, papel o tijera</title>
+</head>
+<body>
+    <h1>Piedra🪨, papel📄 o tijera✂️</h1>
+
+    <div class="scoreboard">
+        <p>Jugador: <span id="player-score">0</span></p>
+        <p>Computadora: <span id="computer-score">0</span></p>
+    </div>
+
+    <div class="choices">
+            <button onclick="play('Piedra')">🪨</button>
+            <button onclick="play('Papel')">📄</button>
+            <button onclick="play('Tijera')">✂️</button>
+    </div>
+
+    <div id="result" class="result"></div>
+
+    <script src="./script/script.js"></script>
+</body>
+</html>
